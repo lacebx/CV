@@ -202,8 +202,8 @@ I build functioning systems at the intersection of AI, security, and product eng
 ## Education
 
 **Oklahoma Christian University** — Oklahoma City, OK
-- **M.S., Artificial Intelligence** — *2024*
-- **B.S., Computer Science** (Cybersecurity focus) — *2022*
+- **M.S., Artificial Intelligence** — *2026*
+- **B.S., Computer Science** (Cybersecurity focus) — *2021*
 
 Relevant coursework: Machine Learning, Deep Learning, Network Security, Cryptography, Digital Forensics, Distributed Systems, Database Systems, Software Engineering
 
