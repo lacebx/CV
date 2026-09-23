@@ -2,7 +2,7 @@
 
 **AI Systems Engineer · Security-Aware Full-Stack Builder · Technical Researcher**
 
-📞 929-473-1844 · ✉️ arsenemanzi@pm.me · 🌐 lacebx.github.io · 💻 github.com/lacebx · 🐦 @0xC_137 · 📍 Oklahoma City, OK
+📞 332-320-8311 · ✉️ arsenemanzi@pm.me · 🌐 lacebx.github.io · 💻 github.com/lacebx · 🐦 @0xC_137 · 📍 Oklahoma City, OK
 
 ---
 
@@ -71,7 +71,7 @@ I build functioning systems at the intersection of AI, security, and product eng
 
 ---
 
-### Candidate's Choice / "Unfortunately." — Reverse Interview Platform (2025–2026, 18 months)
+### Candidate's Choice / "Unfortunately." — Reverse Interview Platform (2026)
 **Problem:** Job interviews are one-sided. Candidates have no structured way to evaluate employers.
 
 **Solution:** Platform where users interview, score, and reject AI company representatives. Stripe-gated membership with free trial credits.
@@ -103,7 +103,7 @@ I build functioning systems at the intersection of AI, security, and product eng
 
 ---
 
-### me0-mini MVP — Personal AI Assistant with Local LLM (2025)
+### me0-mini MVP — Personal AI Assistant with Local LLM (2023)
 **Problem:** Cloud-dependent AI assistants lack privacy, persistence, and owner-specific knowledge.
 
 **Solution:** Flask + gunicorn service answering questions about its owner via RAG over curated JSON biography, powered by fine-tuned Phi-2 (GGUF) running locally via llama.cpp with FAISS retrieval.
@@ -199,8 +199,8 @@ I build functioning systems at the intersection of AI, security, and product eng
 ## Education
 
 **Oklahoma Christian University** — Oklahoma City, OK
-- **M.S., Artificial Intelligence** — 2024
-- **B.S., Computer Science** (Cybersecurity focus) — 2022
+- **M.S., Artificial Intelligence** — 2026
+- **B.S., Computer Science** (Cybersecurity focus) — 2026
 
 Relevant coursework: Machine Learning, Deep Learning, Network Security, Cryptography, Digital Forensics, Distributed Systems, Database Systems, Software Engineering
 
